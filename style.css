@@ -1,3 +1,35 @@
-h1 {
-  color: crimson;
+body {
+  background-color: whitesmoke;
+}
+ul {
+  list-style-type: circle;
+}
+ul li {
+  margin: 12px 0px;
+}
+.page-header {
+  text-align: center;
+  margin: 20px 0px;
+}
+.page-header h1 {
+  margin-bottom: 8px;
+}
+.card {
+  background-color: firebrick;
+  color: whitesmoke;
+  padding: 10px 25px;
+  margin: 20px 0px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 1px 1px 10px black;
+}
+
+.card a {
+  text-decoration: none;
+  background-color: whitesmoke;
+  color: firebrick;
+  padding: 6px 8px;
+  border-radius: 10px;
+  display: block;
+  width: fit-content;
 }

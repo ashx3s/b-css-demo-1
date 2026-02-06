@@ -22,3 +22,11 @@
 - topic based like fonts
   - fonts.css
 - reset.css <-- we'll talk about this one later ;)
+
+## Styles we want to implement
+
+- background colors
+- customize bullets
+- text positioning
+- text layout
+- link styling?
