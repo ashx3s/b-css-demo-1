@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CPRG 213b Web Dev CSS Intro</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Embedded Styles Example
+  <style>
+    h1 {
+      color: red;
+    }
+  </style>
+  -->
+</head>
+
+<body>
+  <header>
+    <!-- Inline Style Example -->
+    <nav style="padding: 20px;">
+      <a href="./index.html">Home</a>
+      <a href="#">About</a>
+      <a href="#">Forms</a>
+    </nav>
+    <div>
+      <!-- Actions -->
+      <!-- Search icon -->
+      <!-- Login -->
+    </div>
+  </header>
+
+  <!-- Specifically This page -->
+  <main>
+    <header>
+      <h1>Introduction to CSS</h1>
+      <p>Using External Style Sheet file</p>
+    </header>
+
+    <section>
+      <h2>Semantic Meaning vs Syntax Meaning</h2>
+      <p><strong>Semantic</strong> is about what is meant by a statement</p>
+      <p><strong>Syntax</strong> is about the structure and order of the language to communicate that meaning</p>
+    </section>
+    <section>
+      <h2>Important Tags to Remember</h2>
+      <ul>
+        <li>main: wraps around page content. sets the tone of this specific page</li>
+        <li>nav: contains information for navigating around the whole site</li>
+        <li>section: a subset of a more specific context. dependent on a main or other tag.</li>
+        <li>article: a piece of information that relates to the main, but can also stand on it's own.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Non Semantic HTML</h2>
+      <ul>
+        <li>div: use div when you are just grouping things stylistically or for a visual convention but not because
+          there is a meaningful difference.</li>
+        <li>span: similar to div but for <strong>inline elements</strong></li>
+      </ul>
+    </section>
+    <section>
+      <header>
+        <h2>Learn More about HTML Code in 2026</h2>
+      </header>
+      <div>
+        <!-- use the div to control the layout of the content within -->
+        <article>
+          <!-- Card element example-->
+          <h3>Form Elements</h3>
+          <p>Forms allow users to send information to the server. It's useful for signup, for sending comments,
+            interacting with others on a platform. buying stuff.</p>
+          <div>
+            <a href="#">Form Page</a>
+          </div>
+        </article>
+        <article>
+          <h3>Connect HTML To CSS</h3>
+          <p>HTML is all well and good but super ugly and unpleasant to interact with. Let's use css to make it look
+            good.</p>
+          <p>the target attribute in the link of this card will make the following link open in a new tab.</p>
+          <div>
+            <a href="https://css-tricks.com/" target="_blank">CSS Tricks</a>
+          </div>
+        </article>
+        <article>
+          <h3>Add interactivity with Javascript</h3>
+          <p>Javascript controls things like form validation, advanced user interaction, advanced animations, tracking
+            user behavior...</p>
+          <p>Check out this video on beginner javascript</p>
+          <div>
+            <a href="https://youtu.be/W6NZfCO5SIk?si=C3WH72kadRrEzRVX" target="_blank"></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <!-- Site footer also wraps around all pages -->
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Forms</a></li>
+      </ul>
+    </nav>
+
+    <p>&copy; 2026 Ashlyn Knox | SAIT Software Development</p>
+  </footer>
+</body>
+
+</html>
